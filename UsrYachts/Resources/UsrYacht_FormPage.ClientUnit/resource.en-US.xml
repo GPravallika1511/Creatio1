@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Yachts form page" />
+			<Item Name="LocalizableStrings.addRecord_f4rh2xu_caption.Value" Value="Add new" />
+			<Item Name="LocalizableStrings.addRecord_fqlk3ay_caption.Value" Value="Add new" />
+			<Item Name="LocalizableStrings.addRecord_m36em9r_caption.Value" Value="Add new" />
+			<Item Name="LocalizableStrings.addRecord_ue971un_caption.Value" Value="Add new" />
+		</Items>
+	</Group>
+</Resources>

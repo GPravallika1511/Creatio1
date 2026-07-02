@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "00db80b8-bd48-4f2f-b2a7-2df3dd0af8d1",
+    "Name": "UsrYacht_Detail",
+    "ModifiedOnUtc": "\/Date(1782819955000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Yachts detail",
+    "DependsOn": []
+  }
+}

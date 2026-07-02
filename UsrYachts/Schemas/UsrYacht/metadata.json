@@ -1,0 +1,194 @@
+= MetaData.Schema.UId "c43405a6-5640-4e66-9fe4-6451d294bd56"
+= MetaData.Schema.A2 "UsrYacht"
+= MetaData.Schema.A5 "6f71e54c-1960-40c9-94f6-073fd67699ab"
+= MetaData.Schema.B6 "417e630e-1a96-4495-b378-ddef65ebbe26"
+= MetaData.Schema.EG1.UId "35ed072d-b64b-48d9-a321-be185b27409b"
+= MetaData.Schema.EG1.A2 "UsrYachtEventsProcess"
+= MetaData.Schema.EG1.A5 "6f71e54c-1960-40c9-94f6-073fd67699ab"
+= MetaData.Schema.EG1.B1 []
+= MetaData.Schema.EG1.B3 []
++ MetaData.Schema.EG1.B8 "0.0.0.0"
+= MetaData.Schema.EG1.FJ1 []
+= MetaData.Schema.EG1.BK37.A3 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK37.A4 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK3 []
+= MetaData.Schema.EG1.BK4 []
+= MetaData.Schema.D8 "1bab9dcf-17d5-49f8-9536-8e0064f1dce0"
++ MetaData.Schema.D29 "null"
++ MetaData.Schema.D30 "null"
++ MetaData.Schema.D31 "null"
++ MetaData.Schema.D4 "2de13537-bf5a-4ddd-ac4e-5726eaa07882"
++ MetaData.Schema.D2 {
+  "UId": "2de13537-bf5a-4ddd-ac4e-5726eaa07882",
+  "A2": "UsrName",
+  "A3": "c43405a6-5640-4e66-9fe4-6451d294bd56",
+  "A4": "c43405a6-5640-4e66-9fe4-6451d294bd56",
+  "A5": "6f71e54c-1960-40c9-94f6-073fd67699ab",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd",
+  "E2": 1,
+  "E5": false
+}
++ MetaData.Schema.D2 {
+  "UId": "d63b03aa-8622-3039-ca50-93130cdab60b",
+  "A2": "UsrPrice",
+  "A3": "c43405a6-5640-4e66-9fe4-6451d294bd56",
+  "A4": "c43405a6-5640-4e66-9fe4-6451d294bd56",
+  "A5": "8098bed3-ac99-4a82-9590-289b59a81881",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "0f9e1613-2210-3d45-ec1e-92f02e8bb2e2",
+  "A2": "UsrLength",
+  "A3": "c43405a6-5640-4e66-9fe4-6451d294bd56",
+  "A4": "c43405a6-5640-4e66-9fe4-6451d294bd56",
+  "A5": "8098bed3-ac99-4a82-9590-289b59a81881",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "549d53af-b58b-bf0a-e7ff-06279d1134d9",
+  "A2": "UsrManager",
+  "A3": "c43405a6-5640-4e66-9fe4-6451d294bd56",
+  "A4": "c43405a6-5640-4e66-9fe4-6451d294bd56",
+  "A5": "8098bed3-ac99-4a82-9590-289b59a81881",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+  "E6": true,
+  "E12": {
+    "FB1": 3,
+    "FB2": "4f367ca9-549b-4a1a-b64e-a40123f52ac0"
+  },
+  "E17": "UsrManagerId",
+  "E18": "UsrManagerName"
+}
++ MetaData.Schema.D2 {
+  "UId": "f752f293-4842-7109-5edc-62f2c72363e7",
+  "A2": "UsrComment",
+  "A3": "c43405a6-5640-4e66-9fe4-6451d294bd56",
+  "A4": "c43405a6-5640-4e66-9fe4-6451d294bd56",
+  "A5": "8098bed3-ac99-4a82-9590-289b59a81881",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd",
+  "E25": true
+}
++ MetaData.Schema.D2 {
+  "UId": "30007415-2a75-2a9f-f9ed-2aea395beaff",
+  "A2": "UsrStatus",
+  "A3": "c43405a6-5640-4e66-9fe4-6451d294bd56",
+  "A4": "c43405a6-5640-4e66-9fe4-6451d294bd56",
+  "A5": "8098bed3-ac99-4a82-9590-289b59a81881",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "5d716574-caae-4e37-ba03-b3962c607ce9",
+  "E6": true,
+  "E20": true,
+  "E12": {
+    "FB1": 1,
+    "FB2": "540a3944-b0db-4700-a717-44c64ec19b31"
+  },
+  "E17": "UsrStatusId",
+  "E18": "UsrStatusName"
+}
++ MetaData.Schema.D2 {
+  "UId": "3305ed2d-2b72-c97d-8b7d-ee990bc0470a",
+  "A2": "UsrDriveType",
+  "A3": "c43405a6-5640-4e66-9fe4-6451d294bd56",
+  "A4": "c43405a6-5640-4e66-9fe4-6451d294bd56",
+  "A5": "8098bed3-ac99-4a82-9590-289b59a81881",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "22345331-b0c3-472a-a56b-d79a357997bb",
+  "E6": true,
+  "E20": true,
+  "E17": "UsrDriveTypeId",
+  "E18": "UsrDriveTypeName"
+}
++ MetaData.Schema.D2 {
+  "UId": "1bcb9667-79b7-8b66-e0ea-1aa85ba5816d",
+  "A2": "UsrPassengerCount",
+  "A3": "c43405a6-5640-4e66-9fe4-6451d294bd56",
+  "A4": "c43405a6-5640-4e66-9fe4-6451d294bd56",
+  "A5": "8098bed3-ac99-4a82-9590-289b59a81881",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "e400543f-780d-c0c5-93d6-4861ff2fc7d8",
+  "A2": "UsrCrewCount",
+  "A3": "c43405a6-5640-4e66-9fe4-6451d294bd56",
+  "A4": "c43405a6-5640-4e66-9fe4-6451d294bd56",
+  "A5": "8098bed3-ac99-4a82-9590-289b59a81881",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "680e6fc7-f42b-1914-2175-95e357ca22e5",
+  "A2": "UsrCaptain",
+  "A3": "c43405a6-5640-4e66-9fe4-6451d294bd56",
+  "A4": "c43405a6-5640-4e66-9fe4-6451d294bd56",
+  "A5": "8098bed3-ac99-4a82-9590-289b59a81881",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "16be3651-8fe2-4159-8dd0-a803d4683dd3",
+  "E6": true,
+  "E17": "UsrCaptainId",
+  "E18": "UsrCaptainName"
+}
++ MetaData.Schema.D2 {
+  "UId": "0cc11f95-533f-3ccd-63f5-cab9d5f6b0e3",
+  "A2": "UsrYachtNumber",
+  "A3": "c43405a6-5640-4e66-9fe4-6451d294bd56",
+  "A4": "c43405a6-5640-4e66-9fe4-6451d294bd56",
+  "A5": "8098bed3-ac99-4a82-9590-289b59a81881",
+  "S2": "325a73b8-0f47-44a0-8412-7606f78003ac",
+  "E5": false,
+  "E12": {
+    "FB1": 4,
+    "FB4": "Y-",
+    "FB5": 2
+  }
+}
+~ MetaData.Schema.D2 [
+  "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+  "e80190a5-03b2-4095-90f7-a193a960adee",
+  "ebf6bb93-8aa6-4a01-900d-c6ea67affe21",
+  "9928edec-4272-425a-93bb-48743fee4b04",
+  "3015559e-cbc6-406a-88af-07f7930be832",
+  "3fabd836-6a53-4d8d-9069-6df88d9dae1e",
+  "2de13537-bf5a-4ddd-ac4e-5726eaa07882",
+  "d63b03aa-8622-3039-ca50-93130cdab60b",
+  "0f9e1613-2210-3d45-ec1e-92f02e8bb2e2",
+  "549d53af-b58b-bf0a-e7ff-06279d1134d9",
+  "f752f293-4842-7109-5edc-62f2c72363e7",
+  "30007415-2a75-2a9f-f9ed-2aea395beaff",
+  "3305ed2d-2b72-c97d-8b7d-ee990bc0470a",
+  "1bcb9667-79b7-8b66-e0ea-1aa85ba5816d",
+  "e400543f-780d-c0c5-93d6-4861ff2fc7d8",
+  "680e6fc7-f42b-1914-2175-95e357ca22e5",
+  "0cc11f95-533f-3ccd-63f5-cab9d5f6b0e3"
+]
+= MetaData.Schema.D20.A2 "UsrYachtEvents"
++ MetaData.Schema.D20.FA1 false
++ MetaData.Schema.D20.FA2 false
++ MetaData.Schema.D20.FA3 false
+= MetaData.Schema.D20.FA4 false
+= MetaData.Schema.D20.FA5 false
+= MetaData.Schema.D20.FA6 false
+= MetaData.Schema.D20.FA7 false
++ MetaData.Schema.D20.FA8 false
++ MetaData.Schema.D20.FA9 false
++ MetaData.Schema.D20.FA10 false
+= MetaData.Schema.D20.FA11 false
+= MetaData.Schema.D20.FA12 false
++ MetaData.Schema.D20.FA16 false
++ MetaData.Schema.D20.FA13 false
++ MetaData.Schema.D20.FA14 false
+= MetaData.Schema.D20.FA15 false
++ MetaData.Schema.D20.FA17 false
+= MetaData.Schema.D36.A3 "c43405a6-5640-4e66-9fe4-6451d294bd56"
+= MetaData.Schema.D36.BS1 false
+- MetaData.Schema.EG1.B6
+- MetaData.Schema.EG1.BK29
+- MetaData.Schema.EG1.BK30
+- MetaData.Schema.D1
+- MetaData.Schema.D20.A5
++ MetaData.Schema.B7 false
++ MetaData.Schema.D2.["ae0e45ca-c495-4fe7-a39d-3ab7278e1617"].E16 false
++ MetaData.Schema.D2.["e80190a5-03b2-4095-90f7-a193a960adee"].E16 false
++ MetaData.Schema.D2.["ebf6bb93-8aa6-4a01-900d-c6ea67affe21"].E16 false
++ MetaData.Schema.D2.["9928edec-4272-425a-93bb-48743fee4b04"].E16 false
++ MetaData.Schema.D2.["3015559e-cbc6-406a-88af-07f7930be832"].E16 false
++ MetaData.Schema.D2.["3fabd836-6a53-4d8d-9069-6df88d9dae1e"].E16 false

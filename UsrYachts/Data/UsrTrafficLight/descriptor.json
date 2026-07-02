@@ -1,0 +1,35 @@
+﻿{
+  "Descriptor": {
+    "UId": "3895e52a-db52-fb51-0e03-9b8f28201249",
+    "Name": "UsrTrafficLight",
+    "ModifiedOnUtc": "\/Date(1782733072000)\/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "6af5e5cd-d6b4-4096-8e78-1793c063b76d",
+      "Name": "UsrTrafficLight"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "9928edec-4272-425a-93bb-48743fee4b04",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "ModifiedOn",
+        "DataTypeValueUId": "d21e9ef4-c064-4012-b286-fa1a8171da44"
+      },
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "d3c73540-2a32-c742-d492-ab7262fd817b",
+        "IsForceUpdate": true,
+        "IsKey": false,
+        "ColumnName": "UsrState",
+        "DataTypeValueUId": "325a73b8-0f47-44a0-8412-7606f78003ac"
+      }
+    ]
+  }
+}
